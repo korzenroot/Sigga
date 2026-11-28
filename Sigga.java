@@ -169,11 +169,6 @@ public class Sigga extends GhidraScript {
             return;
         }
 
-        if (!isSupportedX86Program()) {
-            printerr("Sigga: Only 32-bit x86 and 64-bit x86 programs are supported.");
-            return;
-        }
-
         Address cursorAddr = currentLocation.getAddress();
         Function func = getFunctionContaining(cursorAddr);
         if (func == null) {
