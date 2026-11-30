@@ -409,6 +409,7 @@ public class Sigga extends GhidraScript {
         println(" SIGGA SUCCESS - " + result.tier);
         println("==================================================");
         println("Signature:  " + result.signature);
+        println("RegEx:      \\x" + result.signature.replace(" ?", ".").replace(" ", "\\x"));
         println("Address:    " + result.address);
         println("Offset:     +" + Long.toHexString(result.offset).toUpperCase());
         println("Heuristic confidence: " + result.quality + "/100");
